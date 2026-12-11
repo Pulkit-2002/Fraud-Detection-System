@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+outputs/
+.venv/
+venv/
+.DS_Store
+# the 470 MB dataset must be downloaded from Kaggle, never committed
+Fraud.csv
+*.csv
